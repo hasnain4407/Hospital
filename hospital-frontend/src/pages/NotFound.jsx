@@ -1,0 +1,13 @@
+import { useNavigate } from "react-router-dom";
+
+const NotFound = () => {
+  const navigate = useNavigate();          
+    return (
+        <div className="flex flex-col items-center justify-center h-screen">
+            <h1 className="text-6xl font-bold text-gray-800 mb-4">404</h1>
+            <p className="text-xl text-gray-600 mb-8">Page Not Found</p>
+            <button onClick={() => navigate('/')} className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 font-semibold transition">Go Home</button>
+        </div>
+    );          
+}
+export default NotFound;

@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@plugin 'daisyui';
+@media print {
+  body * { visibility: hidden; }
+  .invoice-print, .invoice-print * { visibility: visible; }
+  .invoice-print {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+  }
+  button { display: none !important; }
+}
